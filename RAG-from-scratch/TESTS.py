@@ -1,0 +1,17 @@
+TESTS = [
+    ('Why am I always thirsty and urinating often?', 'diabetes.txt'),
+    ('Which condition raises stroke risk without obvious symptoms?', 'hypertension.txt'),
+    ('What temperature counts as feverish?', 'fever.txt'),
+    ('What suggests a bone injury?', 'fracture.txt'),
+    ('My head feels squeezed after a stressful day', 'headache.txt'),
+    ('One-sided throbbing pain and light hurts my eyes', 'migraine.txt'),
+    ('Why do I wheeze when exercising?', 'asthma.txt'),
+    ('Could low iron make me look pale?', 'anemia.txt'),
+    ('Pain behind the eyes with rash after mosquito bites', 'dengue.txt'),
+    ('Which illness is prevented by sleeping under nets?', 'malaria.txt'),
+    ('What disease comes from dirty drinking water and lasts with fever?', 'typhoid.txt'),
+    ('Cough for weeks and sweating at night', 'tuberculosis.txt'),
+    ('How do I replace lost salts after loose motions?', 'dehydration.txt'),
+    ('Stomach cramps and vomiting after eating outside', 'food_poisoning.txt'),
+    ('Will antibiotics cure a runny nose?', 'common_cold.txt'),
+]
